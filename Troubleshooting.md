@@ -1,5 +1,4 @@
 
-
 ❌ Problem: "ADB server killed"
 ✅ Solution: Connect via USB once, then run the script again.
 
