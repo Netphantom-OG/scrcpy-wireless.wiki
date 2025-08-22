@@ -1,4 +1,3 @@
-# Usage
 
 1. Connect your phone via USB (only for the first time or if ADB was reset).
 2. The script will:
